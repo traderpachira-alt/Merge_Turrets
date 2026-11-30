@@ -1,0 +1,17 @@
+GreenBeetle.png
+size:512,256
+filter:Linear,Linear
+pma:true
+Body
+bounds:2,42,235,201
+offsets:14,16,262,233
+LegBot
+bounds:2,2,38,51
+offsets:8,9,58,63
+rotate:90
+LegTop
+bounds:55,5,47,35
+offsets:8,7,70,49
+Shade
+bounds:239,77,246,166
+offsets:7,7,262,183

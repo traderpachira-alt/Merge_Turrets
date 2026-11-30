@@ -1,0 +1,16 @@
+FlyingOrange.png
+size:512,128
+filter:Linear,Linear
+pma:true
+Body
+bounds:2,2,152,121
+offsets:9,20,170,161
+Eye
+bounds:397,52,76,71
+offsets:9,8,95,87
+Wing1
+bounds:156,14,115,109
+offsets:3,3,122,115
+shade
+bounds:273,41,122,82
+offsets:6,6,134,94
